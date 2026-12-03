@@ -5,7 +5,7 @@ defmodule PhxPlatformUtils.MixProject do
     [
       app: :phx_platform_utils,
       version: "0.1.0",
-      elixir: "~> 1.14",
+      elixir: "~> 1.17.3",
       start_permanent: Mix.env() == :prod,
       deps: deps()
     ]
@@ -22,18 +22,20 @@ defmodule PhxPlatformUtils.MixProject do
   defp deps do
     [
       {:castore, "~> 1.0.12"},
-      {:certifi, "~> 2.14.0"},
-      {:ecto_sql, "~> 3.10"},
+      {:certifi, "~> 2.19.0"},
+      {:ecto_sql, "~> 3.11"},
       {:faker, "~> 0.18"},
-      {:gen_rmq, "~> 4.0"},
-      {:httpoison, "~> 2.2.3"},
+      {:gen_rmq, "~> 4.0.0"},
+      {:httpoison, "~> 3.0.1"},
       {:inflex, "~> 2.1.0"},
       {:jason, "~> 1.4.4"},
       {:joi, "~> 0.2.1"},
-      {:logger_json, "~> 7.0.0"},
+      {:logger_json, "~> 5.1.4"},
       {:phoenix, "~> 1.7.21"},
-      {:phoenix_ecto, "~> 4.6.3"},
-      {:redix, "~> 1.5.2"}
+      {:phoenix_ecto, "~> 4.7.0"},
+      {:redix, "~> 1.10.0"},
+      {:amqp, "~> 4.3", override: true},
+      {:decimal, "~> 3.1.2", override: true}
     ]
   end
 end
