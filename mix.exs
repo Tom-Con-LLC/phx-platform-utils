@@ -23,9 +23,9 @@ defmodule PhxPlatformUtils.MixProject do
     [
       {:castore, "~> 1.0.12"},
       {:certifi, "~> 2.14.0"},
-      {:ecto_sql, "~> 3.10"},
+      {:ecto_sql, "~> 3.11"},
       {:faker, "~> 0.18"},
-      {:gen_rmq, "~> 4.0"},
+      {:gen_rmq, "~> 4.0.0"},
       {:httpoison, "~> 2.2.3"},
       {:inflex, "~> 2.1.0"},
       {:jason, "~> 1.4.4"},
@@ -33,7 +33,8 @@ defmodule PhxPlatformUtils.MixProject do
       {:logger_json, "~> 7.0.0"},
       {:phoenix, "~> 1.7.21"},
       {:phoenix_ecto, "~> 4.6.3"},
-      {:redix, "~> 1.5.2"}
+      {:redix, "~> 1.5.2"},
+      {:amqp, "~> 4.3", override: true}
     ]
   end
 end
