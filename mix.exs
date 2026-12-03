@@ -30,7 +30,7 @@ defmodule PhxPlatformUtils.MixProject do
       {:inflex, "~> 2.1.0"},
       {:jason, "~> 1.4.4"},
       {:joi, "~> 0.2.1"},
-      {:logger_json, "~> 7.0.0"},
+      {:logger_json, "~> 5.1.4"},
       {:phoenix, "~> 1.7.21"},
       {:phoenix_ecto, "~> 4.7.0"},
       {:redix, "~> 1.10.0"},
