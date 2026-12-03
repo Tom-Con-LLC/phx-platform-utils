@@ -32,8 +32,8 @@ defmodule PhxPlatformUtils.MixProject do
       {:joi, "~> 0.2.1"},
       {:logger_json, "~> 7.0.0"},
       {:phoenix, "~> 1.7.21"},
-      {:phoenix_ecto, "~> 4.6.3"},
-      {:redix, "~> 1.5.2"},
+      {:phoenix_ecto, "~> 4.7.0"},
+      {:redix, "~> 1.10.0"},
       {:amqp, "~> 4.3", override: true},
       {:decimal, "~> 3.1.2", override: true}
     ]
